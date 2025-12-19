@@ -17,6 +17,7 @@
      - Lettres par des chiffres (o→0, a→4, l→1, etc.)
      - Variations majuscules/minuscules
      - Combinaisons des deux
+     Et ça grâce à un fichier python : wordlist.py
 
 3. Brute force avec wordlist personnalisée
    - Technique : Password Spraying

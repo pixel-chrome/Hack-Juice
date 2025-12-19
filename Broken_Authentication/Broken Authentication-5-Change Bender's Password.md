@@ -1,7 +1,7 @@
 # Change Bender's Password
 
-- **Catégorie** : Broken Authentication / Injection
-- **Difficulté** : 4
+- **Catégorie** : Broken Authentication 
+- **Difficulté** : 5
 - **Tags** : SQL Injection, Authentication Bypass, Password Change
 
 ## Méthodologie

@@ -1,8 +1,8 @@
 # Database Schema
 
-- **Catégorie** : Injection - SQL Injection
-- **Difficulté** : 4
-- **Tags** : SQL Injection, UNION-based, Information Disclosure, Schema Extraction
+- **Catégorie** : Injection
+- **Difficulté** : 3
+- **Tags** : SQL Injection, Schema Extraction
 
 ## Méthodologie
 
@@ -39,9 +39,9 @@
 - **Composant affecté** : API - Endpoint de recherche de produits
 - **Sévérité** : Critique
 - **Cause** : 
-  - Absence de requêtes préparées (Prepared Statements)
+  - Absence de requêtes préparées
   - Concaténation directe de l'input utilisateur dans la requête SQL
-  - Pas de validation ou sanitisation des paramètres
+  - Pas de validation des paramètres
 
 ## Risques
 
@@ -55,14 +55,13 @@
 
 - **Correction** : 
   - **URGENT** : Utiliser des Prepared Statements/Parameterized Queries
-  - Implémenter un ORM sécurisé (Sequelize, TypeORM, etc.)
   - Ne JAMAIS concaténer l'input utilisateur dans les requêtes SQL
-  - Valider et sanitiser tous les inputs
+  - Valider tous les inputs
   - Principe du moindre privilège pour les comptes DB
   
 - **Prévention** : 
   - Code reviews systématiques
-  - SAST/DAST tools (SQLMap, Burp Scanner)
+  - SAST(Static Application Security Testing)/DAST (Dynamic Application Security Testing) tools (SQLMap, Burp Scanner)
   - Tests de sécurité réguliers
   - Formation des développeurs sur OWASP Top 10
   - WAF (Web Application Firewall) configuré

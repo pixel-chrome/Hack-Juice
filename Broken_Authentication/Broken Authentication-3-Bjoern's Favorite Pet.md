@@ -6,12 +6,16 @@
 
 ## Méthodologie
 
-1. Recherche OSINT sur Bjoern Kimminich
+1. Découverte de l'adresse email
+   - Technique : OSINT / Énumération
+   - Information trouvée : `bjoern.kimminich@gmail.com`
+   - Source : compte admin(il a tout les mails)
+2. Recherche OSINT sur Bjoern Kimminich
    - Technique : Open Source Intelligence
    - Outils : Recherche internet, vidéos publiques
    - Découverte : Vidéo où Bjoern mentionne son animal de compagnie
 
-2. Identification de l'information
+3. Identification de l'information
    - Résultat : Son chat s'appelle "Zaya"
    - Utilisation : Réponse à la question de sécurité pour reset de password
 

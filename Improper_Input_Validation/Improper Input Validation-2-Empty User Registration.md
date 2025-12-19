@@ -1,7 +1,7 @@
 # Empty User Registration
 
 - **Catégorie** : Improper Input Validation
-- **Difficulté** : 3
+- **Difficulté** : 2
 - **Tags** : Input Validation, Required Fields Bypass, API Manipulation
 
 ## Méthodologie

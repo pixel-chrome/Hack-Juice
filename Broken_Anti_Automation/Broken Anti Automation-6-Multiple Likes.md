@@ -1,7 +1,7 @@
 # Multiple Likes
 
 - **Catégorie** : Broken Anti-Automation
-- **Difficulté** : 4
+- **Difficulté** : 6
 - **Tags** : Race Condition, Concurrency, Rate Limiting Bypass
 
 ## Méthodologie

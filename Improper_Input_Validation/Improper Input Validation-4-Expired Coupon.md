@@ -1,6 +1,6 @@
 # Expired Coupon
 
-- **Catégorie** : Improper Input Validation / Security Misconfiguration
+- **Catégorie** : Improper Input Validation 
 - **Difficulté** : 4
 - **Tags** : Client-Side Validation, Time Manipulation, Logic Bypass
 

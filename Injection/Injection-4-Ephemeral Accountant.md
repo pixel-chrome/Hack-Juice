@@ -1,8 +1,8 @@
 # Ephemeral Accountant
 
-- **Catégorie** : Injection - SQL Injection
-- **Difficulté** : 5
-- **Tags** : SQL Injection, UNION-based, Account Creation, Authentication Bypass
+- **Catégorie** : Injection
+- **Difficulté** : 4
+- **Tags** : SQL Injection, UNION-based, Authentication Bypass
 
 ## Méthodologie
 
@@ -58,16 +58,15 @@
 - Accès à n'importe quel compte (y compris privilégiés)
 - Injection de données temporaires dans les résultats de requête
 - Compromission totale du système d'authentification
-- Impact métier : Violation de comptes, accès non autorisé aux données sensibles, responsabilité légale
+- Impact métier : Violation de comptes, accès non autorisé aux données sensibles
 
 ## Actions
 
 - **Correction** : 
-  - **CRITIQUE** : Utiliser des Prepared Statements exclusivement
-  - Implémenter un ORM sécurisé
+  - **CRITIQUE** : Utiliser des requetes préparer exclusivement
   - Ne JAMAIS concaténer l'input dans les requêtes SQL
   - Validation stricte de tous les inputs
-  - Hashing sécurisé des mots de passe (bcrypt/Argon2)
+  - Hashing sécurisé des mots de passe (bcrypt)
   
 - **Prévention** : 
   - Audits de sécurité réguliers

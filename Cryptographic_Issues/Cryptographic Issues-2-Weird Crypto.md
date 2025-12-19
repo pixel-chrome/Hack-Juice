@@ -1,7 +1,7 @@
 # Weird Crypto
 
 - **Catégorie** : Cryptographic Issues
-- **Difficulté** : 4
+- **Difficulté** : 2
 - **Tags** : JWT, Weak Hashing, MD5, Information Disclosure
 
 ## Méthodologie
@@ -25,7 +25,7 @@
 3. Identification de l'algorithme de hash
    - Hash trouvé : `0192023a7bbd73250516f069df18b500`
    - Format : 32 caractères hexadécimaux
-   - Algorithme identifié : **MD5**
+   - Algorithme identifié : **MD5** (en cherchant sur internet)
 
 4. Exploitation
    - Action : Déchiffrement du hash MD5 (rainbow tables, cracking)

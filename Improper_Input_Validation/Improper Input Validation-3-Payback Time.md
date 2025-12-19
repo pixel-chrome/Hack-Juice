@@ -1,7 +1,7 @@
 # Payback Time
 
-- **Catégorie** : Improper Input Validation / Business Logic
-- **Difficulté** : 4
+- **Catégorie** : Improper Input Validation
+- **Difficulté** : 3
 - **Tags** : Negative Quantity, Price Manipulation, Logic Bypass
 
 ## Méthodologie

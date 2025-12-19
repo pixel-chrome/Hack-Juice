@@ -1,6 +1,6 @@
 # Admin Registration
 
-- **Catégorie** : Improper Input Validation / Broken Access Control
+- **Catégorie** : Improper Input Validation
 - **Difficulté** : 3
 - **Tags** : Mass Assignment, Privilege Escalation, API Manipulation
 

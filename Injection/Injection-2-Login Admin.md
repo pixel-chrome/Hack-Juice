@@ -1,13 +1,13 @@
 # Login Admin
 
-- **Catégorie** : Injection - SQL Injection
-- **Difficulté** : 3
+- **Catégorie** : Injection
+- **Difficulté** : 2
 - **Tags** : SQL Injection, Authentication Bypass, Comment Injection
 
 ## Méthodologie
 
 1. Identification du compte cible
-   - Email : `admin@juice-sh.op`
+   - Email : `admin@juice-sh.op`(il a commenté ce nuloss)
    - Objectif : Se connecter sans connaître le mot de passe
 
 2. Exploitation via SQL Injection
@@ -42,7 +42,7 @@
 - Compromission totale du système
 - Escalade de privilèges immédiate
 - Accès à toutes les fonctionnalités administratives
-- Impact métier : Prise de contrôle totale, violation de données, responsabilité légale
+- Impact métier : Prise de contrôle totale, violation de données
 
 ## Actions
 

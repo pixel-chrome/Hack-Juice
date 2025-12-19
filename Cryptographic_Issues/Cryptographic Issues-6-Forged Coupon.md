@@ -1,7 +1,7 @@
 # Forged Coupon
 
 - **Catégorie** : Cryptographic Issues
-- **Difficulté** : 4
+- **Difficulté** : 6
 - **Tags** : Weak Cryptography, Information Disclosure, Z85/ASCII85
 
 ## Méthodologie

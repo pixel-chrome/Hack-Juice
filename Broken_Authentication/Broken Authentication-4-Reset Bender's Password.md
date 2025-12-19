@@ -1,7 +1,7 @@
 # Reset Bender's Password
 
 - **Catégorie** : Broken Authentication
-- **Difficulté** : 3
+- **Difficulté** : 4
 - **Tags** : OSINT, Security Questions, Brute Force
 
 ## Méthodologie

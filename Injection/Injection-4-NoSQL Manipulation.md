@@ -1,6 +1,6 @@
 # NoSQL Manipulation
 
-- **Catégorie** : Injection - NoSQL Injection
+- **Catégorie** : Injection
 - **Difficulté** : 4
 - **Tags** : NoSQL Injection, MongoDB, Mass Update, $ne Operator
 

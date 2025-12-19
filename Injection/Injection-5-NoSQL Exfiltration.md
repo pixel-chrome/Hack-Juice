@@ -1,14 +1,14 @@
 # NoSQL Exfiltration
 
-- **Catégorie** : Injection - NoSQL Injection
-- **Difficulté** : 4
+- **Catégorie** : Injection
+- **Difficulté** : 5
 - **Tags** : NoSQL Injection, MongoDB, Logic Bypass, Order Tracking
 
 ## Méthodologie
 
 1. Identification de la fonctionnalité vulnérable
    - Feature : Track Result / Order Tracking
-   - Endpoint : Probablement `/track-order` ou similaire
+   - Endpoint : `/track-reslut`
    - Input : ID de commande
 
 2. Test d'injection NoSQL
@@ -48,7 +48,7 @@
 - Violation massive de données client
 - Accès non autorisé aux informations de commande
 - Exposition de données personnelles (adresses, achats)
-- Non-conformité RGPD (accès non autorisé aux PII)
+- Non-conformité RGPD(Règlement Général sur la Protection des Données)(accès non autorisé aux PII(Personally Identifiable Information))
 - Impact métier : Violation de données, amendes RGPD, perte de confiance, litiges
 
 ## Actions
@@ -56,13 +56,12 @@
 - **Correction** : 
   - **URGENT** : Utiliser des méthodes sécurisées de requête MongoDB
   - Ne jamais concaténer l'input dans les requêtes
-  - Valider strictement le format de l'orderId (ex: UUID, numeric)
-  - Utiliser des bibliothèques comme mongoose avec validation
-  - Vérifier l'ownership (l'utilisateur peut-il accéder à cette commande?)
+  - Valider strictement le format de l'orderId
+  - Vérifier l'appartenance (l'utilisateur peut-il accéder à cette commande?)
   
 - **Prévention** : 
   - Sanitiser tous les inputs avec des bibliothèques dédiées
-  - Implémenter une autorisation stricte (RBAC)
+  - Implémenter une autorisation stricte - RBAC(Role-Based Access Control)
   - Ne retourner que les commandes de l'utilisateur authentifié
   - Logger tous les accès aux commandes
   - Monitoring des requêtes anormales (trop de résultats)

@@ -1,6 +1,6 @@
-# Christmas Super-Surprise-Box
+# Christmas Special
 
-- **Catégorie** : Injection / Broken Access Control
+- **Catégorie** : Injection 
 - **Difficulté** : 4
 - **Tags** : IDOR, Deleted Items Access, Parameter Tampering
 
@@ -50,7 +50,7 @@
 - Accès à des offres expirées ou invalides
 - Problèmes de stock et de logistique
 - Prix obsolètes ou incorrects
-- Impact métier : Perte financière, problèmes de fulfillment, confusion clients
+- Impact métier : Perte financière, confusion clients
 
 ## Actions
 

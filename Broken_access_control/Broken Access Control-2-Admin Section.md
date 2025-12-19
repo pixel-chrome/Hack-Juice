@@ -1,7 +1,7 @@
 # Admin Section
 
 - **Catégorie** : Broken Access Control
-- **Difficulté** : 3
+- **Difficulté** : 2
 - **Tags** : Access Control, Navigation, URL Manipulation
 
 ## Méthodologie

@@ -22,7 +22,7 @@
 ## Vulnérabilité
 
 - **Type** : Broken Access Control (IDOR + Mass Assignment)
-- **Composant affecté** : API - Endpoint de reviews
+- **Composant affecté** : API - Endpoint de reviewsYou successfully solved a challenge: Error Handling (Provoke an error that is neither very gracefully nor consistently handled.)
 - **Sévérité** : Élevé
 - **Cause** : Absence de validation de l'identité de l'utilisateur côté serveur, confiance aveugle dans les paramètres client
 
@@ -50,4 +50,4 @@
 
 ## Conclusion
 
-- Compétences acquises : Exploitation des vulnérabilités IDOR dans les systèmes de reviews et compréhension des risques de Mass Assignment.
+- Compétences acquises : Exploitation des vulnérabilités IDOR(Insecure Direct Object Reference) dans les systèmes de reviews et compréhension des risques de Mass Assignment.

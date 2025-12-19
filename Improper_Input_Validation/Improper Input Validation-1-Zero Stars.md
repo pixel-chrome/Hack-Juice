@@ -1,7 +1,7 @@
 # Zero Stars
 
 - **Catégorie** : Improper Input Validation
-- **Difficulté** : 3
+- **Difficulté** : 1
 - **Tags** : Input Validation, Range Validation, API Manipulation
 
 ## Méthodologie

@@ -1,7 +1,7 @@
 # Nested Easter Egg
 
-- **Catégorie** : Cryptographic Issues / Security through Obscurity
-- **Difficulté** : 3
+- **Catégorie** : Cryptographic Issues
+- **Difficulté** : 4
 - **Tags** : Multi-layer Decryption, Base64, ROT13, File Access
 
 ## Méthodologie

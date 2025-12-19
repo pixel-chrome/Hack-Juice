@@ -2,7 +2,7 @@
 
 - **Catégorie** : Broken Access Control
 - **Difficulté** : 3
-- **Tags** : IDOR, Parameter Pollution, API Manipulation
+- **Tags** : IDOR(Insecure Direct Object Reference), Parameter Pollution, API Manipulation
 
 ## Méthodologie
 

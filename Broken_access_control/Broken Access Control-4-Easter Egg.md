@@ -1,7 +1,7 @@
 # Easter Egg
 
-- **Catégorie** : Broken Access Control / Security through Obscurity
-- **Difficulté** : 3
+- **Catégorie** : Broken Access Control
+- **Difficulté** : 4
 - **Tags** : File Access, Cryptography, Base64, ROT13
 
 ## Méthodologie
@@ -12,7 +12,7 @@
    - Action : Naviguer vers `/ftp`
 
 2. Manipulation de l'extension de fichier
-   - Action : Changer l'extension de `eastere.gg` en `.md`
+   - Action : Changer l'extension de `eastere.gg` en `.md` avec `%2500`
    - Observation clé : Le serveur expose des fichiers avec des extensions non standard
 
 3. Décodage Base64

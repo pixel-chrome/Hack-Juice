@@ -11,7 +11,7 @@
    - Observation : Question de sécurité à répondre
 
 2. Réponse par déduction/intuition
-   - Technique : Guessing / OSINT
+   - Technique : OSINT + Brute Force avec plusieurs noms(George Samuel Kirk)
    - Réponse trouvée : `Samuel`
    - Résultat : Récupération du mot de passe réussie
 
