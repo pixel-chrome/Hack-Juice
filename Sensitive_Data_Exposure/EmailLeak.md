@@ -1,1 +1,0 @@
-https://ctf.juice.cyber.epitest.eu/rest/user/whoami?callback=anyname
