@@ -1,7 +1,7 @@
 # <Nom du challenge>
 
 - **Catégorie** : <OWASP category>
-- **Difficulté** : <3 / 4 / 5>
+- **Difficulté** : <1 / 2 / 3 / 4 / 5 / 6>
 - **Tags** : <Injection, XSS, OSINT, ...>
 
 ## Méthodologie

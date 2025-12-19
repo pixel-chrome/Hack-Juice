@@ -1,7 +1,7 @@
 # Bully Chatbot
 
 - **Catégorie** : Miscellaneous
-- **Difficulté** : 3
+- **Difficulté** : 1
 - **Tags** : Chatbot Abuse, Rate Limiting, Spam
 
 ## Méthodologie

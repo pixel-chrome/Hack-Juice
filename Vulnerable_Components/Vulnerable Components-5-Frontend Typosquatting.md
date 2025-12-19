@@ -1,7 +1,7 @@
 # Frontend Typosquatting
 
 - **Catégorie** : Vulnerable Components
-- **Difficulté** : 4
+- **Difficulté** : 5
 - **Tags** : Typosquatting, Supply Chain Attack, NPM Security
 
 ## Méthodologie
@@ -16,7 +16,7 @@
 
 3. Identification du package typosquatté
    - Package légitime : `ngx-cookie` (correct)
-   - Package typosquatté trouvé : **`ngy-cookie`** (malveillant)
+   - Package typosquatté trouvé : **`ngy-cookie`**
    - Différence : `ngx` → `ngy` (typo)
 
 4. Validation

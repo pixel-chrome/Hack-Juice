@@ -1,14 +1,14 @@
 # Blocked RCE DoS
 
-- **Catégorie** : Insecure Deserialization / Denial of Service
-- **Difficulté** : 4
+- **Catégorie** : Insecure Deserialization
+- **Difficulté** : 5
 - **Tags** : Code Injection, DoS, API Documentation Exposure, Infinite Loop
 
 ## Méthodologie
 
 1. Découverte de la documentation API
    - URL : `/api-docs`
-   - Observation : Exposition du schéma API (probablement Swagger/OpenAPI)
+   - Observation : Exposition du schéma API (par Swagger)
    - Information : Structure des orders et possibilité de placer des orders customisés
 
 2. Construction d'un payload malveillant

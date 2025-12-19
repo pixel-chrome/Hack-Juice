@@ -1,7 +1,7 @@
 # Score Board
 
-- **Catégorie** : Miscellaneous / Security through Obscurity
-- **Difficulté** : 3
+- **Catégorie** : Miscellaneous
+- **Difficulté** : 1
 - **Tags** : Information Disclosure, Source Code Analysis, Hidden Routes
 
 ## Méthodologie

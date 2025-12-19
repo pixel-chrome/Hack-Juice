@@ -1,6 +1,6 @@
 # Memory Bomb (Billion Laughs Attack)
 
-- **Catégorie** : Insecure Deserialization / Denial of Service
+- **Catégorie** : Insecure Deserialization
 - **Difficulté** : 5
 - **Tags** : YAML Bomb, Billion Laughs, DoS, Resource Exhaustion
 
@@ -36,9 +36,9 @@
    - `a` contient 15 éléments
    - `b` contient 10×a = 150 éléments
    - Expansion exponentielle jusqu'à `i`
-   - Résultat final : **~1.5 milliards d'éléments**
+   - Résultat final : ~1.5 milliards d'éléments
    - Le parser YAML doit les charger en mémoire
-   - RAM insuffisante → **Timeout/Crash du serveur**
+   - RAM insuffisante → Timeout/Crash du serveur
 
 ## Vulnérabilité
 
@@ -62,7 +62,7 @@
 
 - **Correction** : 
   - **URGENT** : Désactiver le parsing YAML ou utiliser un parser safe
-  - Limiter la profondeur d'expansion (max depth)
+  - Limiter la profondeur d'expansion (max depth pour ne pas avoir d'expression a +1.5M d'éléments)
   - Limiter la taille maximale après expansion
   - Valider le contenu réel des fichiers (magic bytes)
   - Timeout strict sur le parsing

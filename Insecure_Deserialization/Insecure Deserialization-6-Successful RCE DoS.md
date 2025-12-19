@@ -1,7 +1,7 @@
 # Successful RCE DoS (ReDoS)
 
-- **Catégorie** : Insecure Deserialization / Denial of Service
-- **Difficulté** : 5
+- **Catégorie** : Insecure Deserialization
+- **Difficulté** : 6
 - **Tags** : ReDoS, Regular Expression DoS, Code Injection, Complexity Attack
 
 ## Méthodologie
@@ -20,12 +20,12 @@
 3. Principe de l'attaque
    - Regex : `/((a+)+)b/`
    - String testée : 29 caractères 'a' (sans 'b' final)
-   - Le moteur regex doit tester **toutes les combinaisons possibles** :
+   - Le moteur regex doit tester toutes les combinaisons possibles :
      - `(aaaaaaaaaaaaaaaaaaaaaaaaaaaa)(a)`
      - `(aaaaaaaaaaaaaaaaaaaaaaaaaa)(aa)`
      - `(aaaaaaaaaaaaaaaaaaaaaaaaaa)(a)(a)`
      - etc.
-   - Complexité : **2^29 = 536 millions de combinaisons**
+   - Complexité : 2^29 = 536 millions de combinaisons
 
 4. Résultat
    - Le serveur "plante" (timeout/crash)

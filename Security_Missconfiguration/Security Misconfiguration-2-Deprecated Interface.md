@@ -1,7 +1,7 @@
 # Deprecated Interface
 
 - **Catégorie** : Security Misconfiguration
-- **Difficulté** : 3
+- **Difficulté** : 2
 - **Tags** : XML Upload, Deprecated Features, File Upload
 
 ## Méthodologie
