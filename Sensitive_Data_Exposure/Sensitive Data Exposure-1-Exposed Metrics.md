@@ -1,7 +1,7 @@
 # Exposed Metrics
 
-- **Catégorie** : Sensitive Data Exposure / Security Misconfiguration
-- **Difficulté** : 3
+- **Catégorie** : Sensitive Data Exposure 
+- **Difficulté** : 1
 - **Tags** : Metrics Exposure, Information Disclosure, Monitoring
 
 ## Méthodologie

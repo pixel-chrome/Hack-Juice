@@ -1,6 +1,6 @@
 # Reset Uvogin's Password
 
-- **Catégorie** : Sensitive Data Exposure / Broken Authentication
+- **Catégorie** : Sensitive Data Exposure 
 - **Difficulté** : 4
 - **Tags** : OSINT, Social Media, Security Questions
 
@@ -23,7 +23,7 @@
    - Utilisation : Réponse à la question de sécurité
 
 5. Reset du mot de passe
-   - Question : Probablement "Quel est votre film préféré ?"
+   - Question : "Quel est votre film préféré ?"
    - Réponse : Silence of the Lambs
    - Résultat : Mot de passe réinitialisé avec succès
 

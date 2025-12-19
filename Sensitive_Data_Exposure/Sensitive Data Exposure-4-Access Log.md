@@ -1,7 +1,7 @@
 # Access Log
 
 - **Catégorie** : Sensitive Data Exposure
-- **Difficulté** : 3
+- **Difficulté** : 4
 - **Tags** : Log Exposure, Directory Traversal, Information Disclosure
 
 ## Méthodologie

@@ -1,7 +1,7 @@
 # Visual Geo Stalking
 
 - **Catégorie** : Sensitive Data Exposure
-- **Difficulté** : 3
+- **Difficulté** : 2
 - **Tags** : OSINT, Visual Recognition, Photo Analysis
 
 ## Méthodologie

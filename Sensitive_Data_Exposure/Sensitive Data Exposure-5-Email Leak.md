@@ -1,12 +1,19 @@
 # Email Leak
 
 - **Catégorie** : Sensitive Data Exposure
-- **Difficulté** : 3
+- **Difficulté** : 5
 - **Tags** : JSONP, Information Disclosure, API Exposure
 
 ## Méthodologie
 
-1. Accès à l'endpoint JSONP
+1. Chercher les éléments sur /rest/user/whoami
+
+2. J'ai testé d'ajouter `?callback=test` pour voir ce que ça donner
+   - `typoff hTEST`
+   (interessant)
+3. Brute force pour finalement trouver `callback=anyname`
+
+4. Accès à l'endpoint JSONP
    - URL : `https://ctf.juice.cyber.epitest.eu/rest/user/whoami?callback=anyname`
    - Technique : JSONP callback
    - Résultat : Informations utilisateur exposées via JSONP

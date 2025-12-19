@@ -1,7 +1,7 @@
 # NFT Takeover
 
-- **Catégorie** : Sensitive Data Exposure / Cryptography
-- **Difficulté** : 5
+- **Catégorie** : Sensitive Data Exposure
+- **Difficulté** : 2
 - **Tags** : Blockchain, Mnemonic Phrase, BIP39, Private Key
 
 ## Méthodologie

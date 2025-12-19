@@ -1,7 +1,7 @@
 # Retrieve Blueprint
 
 - **Catégorie** : Sensitive Data Exposure
-- **Difficulté** : 4
+- **Difficulté** : 5
 - **Tags** : Information Disclosure, HTML Manipulation, 3D Models
 
 ## Méthodologie

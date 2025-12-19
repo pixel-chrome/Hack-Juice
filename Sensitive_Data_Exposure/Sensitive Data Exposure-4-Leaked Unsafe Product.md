@@ -1,6 +1,6 @@
 # Leaked Unsafe Product
 
-- **Catégorie** : Sensitive Data Exposure / Injection
+- **Catégorie** : Sensitive Data Exposure
 - **Difficulté** : 4
 - **Tags** : SQL Injection, Deleted Items, Product Safety
 

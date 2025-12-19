@@ -1,7 +1,7 @@
 # Login MC Safe Search
 
 - **Catégorie** : Sensitive Data Exposure / Broken Authentication
-- **Difficulté** : 3
+- **Difficulté** : 2
 - **Tags** : OSINT, Weak Passwords, Password Guessing
 
 ## Méthodologie

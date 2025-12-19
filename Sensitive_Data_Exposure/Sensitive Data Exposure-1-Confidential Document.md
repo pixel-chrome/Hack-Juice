@@ -1,7 +1,7 @@
 # Confidential Document
 
 - **Catégorie** : Sensitive Data Exposure
-- **Difficulté** : 4
+- **Difficulté** : 1
 - **Tags** : Directory Traversal, Information Disclosure, Burp Suite
 
 ## Méthodologie

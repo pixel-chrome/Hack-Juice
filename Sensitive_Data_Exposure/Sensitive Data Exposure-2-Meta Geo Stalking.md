@@ -1,7 +1,7 @@
-# Geo Stalking
+# Meta Geo Stalking
 
 - **Catégorie** : Sensitive Data Exposure
-- **Difficulté** : 4
+- **Difficulté** : 2
 - **Tags** : EXIF Data, Metadata, OSINT, Geolocation
 
 ## Méthodologie

@@ -1,6 +1,6 @@
 # GDPR Data Theft
 
-- **Catégorie** : Sensitive Data Exposure / Broken Access Control
+- **Catégorie** : Sensitive Data Exposure 
 - **Difficulté** : 4
 - **Tags** : IDOR, GDPR, Data Exfiltration, Email Obfuscation Bypass
 
